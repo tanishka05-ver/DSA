@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/tanishka05-ver/DSA/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/tanishka05-ver/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0090-subsets-ii](https://github.com/tanishka05-ver/DSA/tree/master/0090-subsets-ii) |
+| [0523-continuous-subarray-sum](https://github.com/tanishka05-ver/DSA/tree/master/0523-continuous-subarray-sum) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/tanishka05-ver/DSA/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tanishka05-ver/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/tanishka05-ver/DSA/tree/master/1561-maximum-number-of-coins-you-can-get) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/tanishka05-ver/DSA/tree/master/0523-continuous-subarray-sum) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/tanishka05-ver/DSA/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Greedy
 |  |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/tanishka05-ver/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/tanishka05-ver/DSA/tree/master/0049-group-anagrams) |
+| [0523-continuous-subarray-sum](https://github.com/tanishka05-ver/DSA/tree/master/0523-continuous-subarray-sum) |
 ## Backtracking
 |  |
 | ------- |
@@ -75,4 +78,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/tanishka05-ver/DSA/tree/master/0090-subsets-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/tanishka05-ver/DSA/tree/master/0523-continuous-subarray-sum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/tanishka05-ver/DSA/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
