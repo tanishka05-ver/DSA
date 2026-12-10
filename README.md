@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tanishka05-ver/DSA/tree/master/0002-add-two-numbers) |
 | [0523-continuous-subarray-sum](https://github.com/tanishka05-ver/DSA/tree/master/0523-continuous-subarray-sum) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/tanishka05-ver/DSA/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Greedy
@@ -86,4 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/tanishka05-ver/DSA/tree/master/0523-continuous-subarray-sum) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/tanishka05-ver/DSA/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/tanishka05-ver/DSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
